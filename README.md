@@ -130,8 +130,8 @@
 
   <p>
     <a href="https://github.com/xXHvngXx">
-      <img src="https://streak-stats.demolab.com?user=xXHvngXx&background=0f172a&border=1e293b&stroke=1e293b&ring=10b981&fire=38bdf8&currStreakNum=f8fafc&sideNums=f8fafc&currStreakLabel=38bdf8&sideLabels=94a3b8&dates=64748b&border_radius=10" width="66%" alt="xXHvngXx GitHub Streak" />
-    </a>
+  <img src="https://streak-stats.demolab.com?user=xXHvngXx&timezone=Asia%2FHo_Chi_Minh&background=0f172a&border=1e293b&stroke=1e293b&ring=10b981&fire=38bdf8&currStreakNum=f8fafc&sideNums=f8fafc&currStreakLabel=38bdf8&sideLabels=94a3b8&dates=64748b&border_radius=10" width="66%" alt="xXHvngXx GitHub Streak" />
+</a>
   </p>
 
   <br/>
