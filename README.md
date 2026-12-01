@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./pasture-horses.svg?v=1" alt="Peaceful Pasture" width="100%" />
+  <img src="./fischer-banner.svg?v=5" alt="Peaceful Pasture" width="100%" />
 
   <h2>Minh Hung Pham <img src="https://img.shields.io/badge/Software_Engineering-0F172A?style=flat-square&logo=github&logoColor=38BDF8" /></h2>
   <p>
@@ -120,9 +120,8 @@
 <div align="center">
   <p>
     <a href="https://github.com/xXHvngXx">
-      <img src="https://github-readme-stats.vercel.app/api?username=xXHvngXx&show_icons=true&count_private=true&custom_title=GitHub%20Stats&bg_color=0f172a&title_color=38bdf8&text_color=cbd5e1&icon_color=10b981&border_color=1e293b&border_radius=10" width="49%" alt="xXHvngXx GitHub Stats" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=xXHvngXx&theme=github_dark" width="48%" alt="xXHvngXx GitHub Stats" />
     </a>
-    &nbsp;
     <a href="https://github.com/xXHvngXx">
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xXHvngXx&layout=compact&langs_count=8&bg_color=0f172a&title_color=38bdf8&text_color=cbd5e1&border_color=1e293b&border_radius=10" width="48%" alt="xXHvngXx Top Languages" />
     </a>
@@ -136,11 +135,4 @@
 
   <br/>
   <img src="./office-divider.svg?v=1" alt="Workstation Divider" width="100%" />
-
-  <div align="center">
-  <details>
-    <summary><code>[ 🌿 ... ]</code></summary>
-    <br/>
-  </details>
-</div>
 </div>
