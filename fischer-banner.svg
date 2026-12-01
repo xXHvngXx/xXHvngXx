@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="100%" height="100%" role="img" aria-label="Still Not Enough - Bobby Fischer">
+  <defs>
+    
+    <linearGradient id="fadeRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0.15" />
+      <stop offset="68%" stop-color="#0D1117" stop-opacity="0.05" />
+      <stop offset="88%" stop-color="#0D1117" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="1" />
+    </linearGradient>
+
+    <linearGradient id="fadeEdges" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0.45" />
+      <stop offset="15%" stop-color="#0D1117" stop-opacity="0" />
+      <stop offset="85%" stop-color="#0D1117" stop-opacity="0" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0.6" />
+    </linearGradient>
+
+    
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000000" opacity="0.22" />
+    </pattern>
+
+    <clipPath id="bannerClip">
+      <rect width="800" height="340" rx="10" />
+    </clipPath>
+
+    <style>
+      .bg { fill: #0D1117; }
+      .border-frame { fill: none; stroke: #21262D; stroke-width: 1.5; }
+      
+      .tag {
+        font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
+        font-size: 10px;
+        font-weight: 600;
+        fill: #6E7681;
+        letter-spacing: 3px;
+      }
+
+      .quote-main {
+        font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;
+        font-size: 32px;
+        font-weight: 900;
+        fill: #F0F6FC;
+        letter-spacing: 2.5px;
+      }
+
+      .quote-glitch-r {
+        font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;
+        font-size: 32px;
+        font-weight: 900;
+        fill: #FF2A4D;
+        letter-spacing: 2.5px;
+        opacity: 0;
+        animation: textGlitchR 4.5s infinite;
+      }
+
+      .quote-glitch-c {
+        font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;
+        font-size: 32px;
+        font-weight: 900;
+        fill: #00E5FF;
+        letter-spacing: 2.5px;
+        opacity: 0;
+        animation: textGlitchC 4.5s infinite;
+      }
+
+      .sub-line {
+        font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+        font-size: 11px;
+        fill: #8B949E;
+        letter-spacing: 1.5px;
+      }
+
+      .cursor {
+        fill: #F0F6FC;
+        animation: blink 1.1s steps(2, start) infinite;
+      }
+
+      /* Hiệu ứng Glitch cho thanh đen che mắt Fischer */
+      .eye-bar-main {
+        fill: #050505;
+        animation: barJitter 3.6s infinite;
+      }
+      .eye-bar-slice1 {
+        fill: #050505;
+        animation: sliceTop 3.6s infinite;
+      }
+      .eye-bar-slice2 {
+        fill: #050505;
+        animation: sliceBottom 3.6s infinite;
+      }
+      .eye-bar-rgb-r {
+        fill: #FF2A4D;
+        opacity: 0;
+        animation: rgbShiftR 3.6s infinite;
+      }
+      .eye-bar-rgb-c {
+        fill: #00E5FF;
+        opacity: 0;
+        animation: rgbShiftC 3.6s infinite;
+      }
+
+      @keyframes barJitter {
+        0%, 82%, 100% { transform: translate(0, 0); }
+        83% { transform: translate(-3px, 0.5px); }
+        84.5% { transform: translate(4px, -0.5px); }
+        86% { transform: translate(-1.5px, 0); }
+        87.5% { transform: translate(2px, 0.5px); }
+        89% { transform: translate(0, 0); }
+        94% { transform: translate(3px, 0); }
+        95% { transform: translate(-2px, 0); }
+        96% { transform: translate(0, 0); }
+      }
+
+      @keyframes sliceTop {
+        0%, 82%, 100% { transform: translateX(0); opacity: 0; }
+        83%, 88% { transform: translateX(-6px); opacity: 1; }
+        94%, 95.5% { transform: translateX(5px); opacity: 1; }
+      }
+
+      @keyframes sliceBottom {
+        0%, 82%, 100% { transform: translateX(0); opacity: 0; }
+        83.5%, 88.5% { transform: translateX(6px); opacity: 1; }
+        94.5%, 96% { transform: translateX(-4px); opacity: 1; }
+      }
+
+      @keyframes rgbShiftR {
+        0%, 82%, 100% { opacity: 0; transform: translate(0, 0); }
+        83%, 87% { opacity: 0.75; transform: translate(-4px, -1px); }
+        94%, 95.5% { opacity: 0.75; transform: translate(3px, 1px); }
+      }
+
+      @keyframes rgbShiftC {
+        0%, 82%, 100% { opacity: 0; transform: translate(0, 0); }
+        83.5%, 87.5% { opacity: 0.75; transform: translate(4px, 1px); }
+        94.5%, 96% { opacity: 0.75; transform: translate(-3px, -1px); }
+      }
+
+      @keyframes textGlitchR {
+        0%, 88%, 100% { opacity: 0; transform: translate(0, 0); }
+        89% { opacity: 0.8; transform: translate(-2.5px, 0); }
+        90.5% { opacity: 0; }
+        93% { opacity: 0.7; transform: translate(2px, 0); }
+        94% { opacity: 0; }
+      }
+
+      @keyframes textGlitchC {
+        0%, 88%, 100% { opacity: 0; transform: translate(0, 0); }
+        89.5% { opacity: 0.8; transform: translate(2.5px, 0); }
+        91% { opacity: 0; }
+        93.5% { opacity: 0.7; transform: translate(-2px, 0); }
+        94.5% { opacity: 0; }
+      }
+
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    
+    <rect width="800" height="340" class="bg" />
+
+    
+    
+    
+
+    
+    <rect x="0" y="0" width="510" height="340" fill="url(#fadeRight)" />
+    <rect x="0" y="0" width="510" height="340" fill="url(#fadeEdges)" />
+    <rect x="0" y="0" width="800" height="340" fill="url(#scanlines)" />
+
+    
+    <g>
+      
+      <rect x="208" y="143" width="36" height="9" class="eye-bar-rgb-r" />
+      <rect x="208" y="143" width="36" height="9" class="eye-bar-rgb-c" />
+      
+      <rect x="208" y="143" width="36" height="9" class="eye-bar-main" />
+      
+      <rect x="208" y="143" width="36" height="4.5" class="eye-bar-slice1" />
+      <rect x="208" y="147.5" width="36" height="4.5" class="eye-bar-slice2" />
+    </g>
+
+    
+    <g transform="translate(465, 118)">
+      <text x="0" y="0" class="tag">// NO MERCY • NO EXCUSES</text>
+
+      
+      <g transform="translate(0, 44)">
+        <text x="0" y="0" class="quote-glitch-r">STILL NOT</text>
+        <text x="0" y="0" class="quote-glitch-c">STILL NOT</text>
+        <text x="0" y="0" class="quote-main">STILL NOT</text>
+      </g>
+
+      <g transform="translate(0, 82)">
+        <text x="0" y="0" class="quote-glitch-r">ENOUGH.</text>
+        <text x="0" y="0" class="quote-glitch-c">ENOUGH.</text>
+        <text x="0" y="0" class="quote-main">ENOUGH.</text>
+        <rect x="174" y="-23" width="12" height="25" class="cursor" />
+      </g>
+
+      
+      <line x1="0" y1="106" x2="290" y2="106" stroke="#30363D" stroke-width="1" />
+      <circle cx="3" cy="126" r="2.5" fill="#FF2A4D" />
+      <text x="14" y="130" class="sub-line">KEEP GRINDING IN SILENCE.</text>
+    </g>
+
+    
+    <rect x="0.75" y="0.75" width="798.5" height="338.5" rx="9.5" class="border-frame" />
+  </g>
+</svg>
