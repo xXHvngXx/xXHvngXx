@@ -91,18 +91,8 @@
       <p>Full-stack airline reservation platform built on a 17-table relational schema, featuring real-time seat locking with a 15-minute payment timeout, transit routing, and automated VAT invoicing.</p>
       <code>ASP.NET Core MVC</code> • <code>ADO.NET</code> • <code>SQL Server</code>
     </td>
-    <td width="50%" valign="top">
-      <h4>🎬 CineVerse Cinema Ticketing Platform</h4>
-      <p>Web-based theater management and real-time seat booking application featuring socket-driven live seat state synchronization and automated booking workflows.</p>
-      <code>Java Spring Boot</code> • <code>Thymeleaf</code> • <code>MySQL</code> • <code>Sockets</code>
-    </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h4>🗺️ Việt Đi — Smart Tourism Mobile App</h4>
-      <p>Cross-platform travel discovery guide with interactive map routing, cloud media storage, and real-time user authentication.</p>
-      <code>Flutter</code> • <code>Provider</code> • <code>Firebase</code> • <code>OpenStreetMap</code>
-    </td>
     <td width="50%" valign="top">
       <h4>📊 E-Commerce Customer Segmentation & Analytics</h4>
       <p>Machine learning pipeline analyzing UCI Online Retail II transaction datasets for RFM clustering and predictive customer behavior modeling.</p>
