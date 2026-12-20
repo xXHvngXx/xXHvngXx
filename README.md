@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./fischer-banner.svg?v=5" alt="Banner" width="100%" />
+  <img src="./fischer-banner.svg" alt="Banner" width="100%" />
 
   <h2>Minh Hung Pham</h2>
   <p>
@@ -59,7 +59,7 @@
 | **E-Commerce Customer Segmentation & Analytics** | Machine learning pipeline analyzing UCI Online Retail II transaction datasets for RFM clustering and predictive customer behavior modeling. | `Python`<br/>`K-Means` · `XGBoost`<br/>`Pandas` |
 
 <div align="center">
-  <img src="./office-divider.svg?v=1" alt="Divider" width="100%" />
+  <img src="./office-divider.svg" alt="Divider" width="100%" />
 </div>
 
 <div align="center">
