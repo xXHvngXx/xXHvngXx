@@ -78,11 +78,11 @@
 
 ### Featured Projects
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
       <strong>Domestic Flight Booking</strong> · <code>QL_DatVeMayBay</code><br/>
-      <sub>End-to-end airline reservation platform with real-time seat locking.</sub>
+      <sub>End-to-end airline booking with real-time seat locking.</sub>
       <details>
         <summary><sub>Details</sub></summary>
         <ul>
@@ -90,15 +90,14 @@
           <li>15-minute payment timeout lock, transit routing &amp; VAT invoicing.</li>
         </ul>
       </details>
-      <p>
-        <img src="https://img.shields.io/badge/ASP.NET_Core-0F172A?style=flat-square" alt="ASP.NET Core" />
-        <img src="https://img.shields.io/badge/ADO.NET-1E293B?style=flat-square" alt="ADO.NET" />
-        <img src="https://img.shields.io/badge/SQL_Server-334155?style=flat-square" alt="SQL Server" />
-      </p>
+      <br/>
+      <img src="https://img.shields.io/badge/ASP.NET_Core-0F172A?style=flat-square" alt="ASP.NET Core" />
+      <img src="https://img.shields.io/badge/ADO.NET-1E293B?style=flat-square" alt="ADO.NET" />
+      <img src="https://img.shields.io/badge/SQL_Server-334155?style=flat-square" alt="SQL Server" />
     </td>
     <td width="50%" valign="top">
       <strong>Việt Đi Travel Guide</strong> · <code>VietDi_Mobile</code><br/>
-      <sub>Cross-platform discovery app with maps &amp; role-based admin panel.</sub>
+      <sub>Cross-platform travel app with maps &amp; admin dashboard.</sub>
       <details>
         <summary><sub>Details</sub></summary>
         <ul>
@@ -106,17 +105,16 @@
           <li>Admin analytics dashboard with live Firestore data.</li>
         </ul>
       </details>
-      <p>
-        <img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square" alt="Flutter" />
-        <img src="https://img.shields.io/badge/Firebase-1E293B?style=flat-square" alt="Firebase" />
-        <img src="https://img.shields.io/badge/OpenStreetMap-334155?style=flat-square" alt="OpenStreetMap" />
-      </p>
+      <br/>
+      <img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square" alt="Flutter" />
+      <img src="https://img.shields.io/badge/Firebase-1E293B?style=flat-square" alt="Firebase" />
+      <img src="https://img.shields.io/badge/OpenStreetMap-334155?style=flat-square" alt="OpenStreetMap" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <strong>CineVerse Movie Booking</strong> · <code>movie_ticket_db</code><br/>
-      <sub>Cinema ticket platform with showtime scheduling &amp; seat selection.</sub>
+      <sub>Cinema ticket platform with showtimes &amp; seat selection.</sub>
       <details>
         <summary><sub>Details</sub></summary>
         <ul>
@@ -124,11 +122,10 @@
           <li>Structured MySQL database for halls, schedules &amp; bookings.</li>
         </ul>
       </details>
-      <p>
-        <img src="https://img.shields.io/badge/Spring_Boot-0F172A?style=flat-square" alt="Spring Boot" />
-        <img src="https://img.shields.io/badge/Thymeleaf-1E293B?style=flat-square" alt="Thymeleaf" />
-        <img src="https://img.shields.io/badge/MySQL-334155?style=flat-square" alt="MySQL" />
-      </p>
+      <br/>
+      <img src="https://img.shields.io/badge/Spring_Boot-0F172A?style=flat-square" alt="Spring Boot" />
+      <img src="https://img.shields.io/badge/Thymeleaf-1E293B?style=flat-square" alt="Thymeleaf" />
+      <img src="https://img.shields.io/badge/MySQL-334155?style=flat-square" alt="MySQL" />
     </td>
     <td width="50%" valign="top">
       <strong>E-Commerce Analytics</strong> · <code>RFM &amp; ML</code><br/>
@@ -140,11 +137,10 @@
           <li>RFM clustering via K-Means &amp; prediction with XGBoost.</li>
         </ul>
       </details>
-      <p>
-        <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square" alt="Python" />
-        <img src="https://img.shields.io/badge/K--Means-1E293B?style=flat-square" alt="K-Means" />
-        <img src="https://img.shields.io/badge/XGBoost-334155?style=flat-square" alt="XGBoost" />
-      </p>
+      <br/>
+      <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square" alt="Python" />
+      <img src="https://img.shields.io/badge/K--Means-1E293B?style=flat-square" alt="K-Means" />
+      <img src="https://img.shields.io/badge/XGBoost-334155?style=flat-square" alt="XGBoost" />
     </td>
   </tr>
 </table>
