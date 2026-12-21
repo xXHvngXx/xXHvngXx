@@ -1,37 +1,54 @@
 <div align="center">
-  
-
-  <h2>Minh Hung Pham</h2>
+  <h1>Minh Hung Pham</h1>
   <p>
-    <b>Software Engineering Student • Full-Stack Web &amp; Cross-Platform Mobile</b><br/>
+    <strong>Software Engineering Student • Full-Stack Web &amp; Cross-Platform Mobile</strong><br/>
     Ho Chi Minh City University of Industry and Trade (HUIT)
   </p>
 
-  <p align="center">
-    <a href="https://github.com/xXHvngXx"><img src="https://img.shields.io/badge/GitHub-xXHvngXx-1E293B?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>&nbsp;
-    <a href="https://github.com/xXHvngXx?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Browse_Work-334155?style=flat-square&logo=git&logoColor=white" alt="Repositories" /></a>&nbsp;
+  <p>
+    <a href="https://github.com/xXHvngXx"><img src="https://img.shields.io/badge/GitHub-xXHvngXx-1E293B?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="https://github.com/xXHvngXx?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Browse_Work-334155?style=flat-square&logo=git&logoColor=white" alt="Repositories" /></a>
     <img src="https://img.shields.io/badge/Location-Ho_Chi_Minh_City-475569?style=flat-square" alt="Location" />
   </p>
 </div>
 
 ---
 
-### Profile Overview
+### Activity Terrain
 
-| Aspect | Details |
-| :--- | :--- |
-| **Role** | Third-year Software Engineering Student |
-| **Architecture** | MVC, RESTful APIs, Layered Architecture &amp; Relational Database Design |
-| **Focus Areas** | Backend Systems, Real-Time Booking Engines &amp; Machine Learning Pipelines |
-| **Off-hours** | Classical Chess &amp; Strategic Problem Solving |
-
-### Active Workspace
-
-- **Enterprise Web:** Developing flight booking and e-commerce platforms using `ASP.NET Core MVC` and `Spring Boot`.
-- **Mobile Development:** Building cross-platform travel discovery applications with `Flutter`, `Firebase`, and `OpenStreetMap`.
-- **Data &amp; ML:** Customer segmentation and predictive modeling using `K-Means` and `XGBoost`.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season.svg" />
+    <img alt="3D Contribution Graph" src="./profile-3d-contrib/profile-night-view.svg" width="100%" />
+  </picture>
+</p>
 
 ---
+
+### Profile &amp; Active Workspace
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Profile Overview</strong>
+      <ul>
+        <li><strong>Role:</strong> Third-year Software Engineering Student</li>
+        <li><strong>Architecture:</strong> MVC, RESTful APIs, Layered Architecture &amp; Relational Database Design</li>
+        <li><strong>Focus Areas:</strong> Backend Systems, Real-Time Booking Engines &amp; Machine Learning Pipelines</li>
+        <li><strong>Off-hours:</strong> Classical Chess &amp; Strategic Problem Solving</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Active Workspace</strong>
+      <ul>
+        <li><strong>Enterprise Web:</strong> Developing flight booking and e-commerce platforms using <code>ASP.NET Core MVC</code> and <code>Spring Boot</code>.</li>
+        <li><strong>Mobile Development:</strong> Building cross-platform travel discovery apps with <code>Flutter</code>, <code>Firebase</code>, and <code>OpenStreetMap</code>.</li>
+        <li><strong>Data &amp; ML:</strong> Customer segmentation and predictive modeling using <code>K-Means</code> and <code>XGBoost</code>.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ### Technical Stack
 
@@ -40,8 +57,6 @@
 | **Backend &amp; Systems** | `C#` · `.NET Core` · `Java` · `Spring Boot` |
 | **Mobile &amp; Frontend** | `Flutter` · `Dart` · `Thymeleaf` · `HTML5 / CSS3` |
 | **Database &amp; Data Science** | `SQL Server` · `PostgreSQL` · `MySQL` · `Redis` · `Python` · `Scikit-Learn` |
-
----
 
 ### Selected Projects
 
