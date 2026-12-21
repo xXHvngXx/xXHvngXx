@@ -78,72 +78,55 @@
 
 ### Featured Projects
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Domestic Flight Booking</strong> · <code>QL_DatVeMayBay</code><br/>
-      <sub>End-to-end airline booking with real-time seat locking.</sub>
-      <details>
-        <summary><sub>Details</sub></summary>
-        <ul>
-          <li>17-table relational schema on SQL Server.</li>
-          <li>15-minute payment timeout lock, transit routing &amp; VAT invoicing.</li>
-        </ul>
-      </details>
-      <br/>
-      <img src="https://img.shields.io/badge/ASP.NET_Core-0F172A?style=flat-square" alt="ASP.NET Core" />
-      <img src="https://img.shields.io/badge/ADO.NET-1E293B?style=flat-square" alt="ADO.NET" />
-      <img src="https://img.shields.io/badge/SQL_Server-334155?style=flat-square" alt="SQL Server" />
-    </td>
-    <td width="50%" valign="top">
-      <strong>Việt Đi Travel Guide</strong> · <code>VietDi_Mobile</code><br/>
-      <sub>Cross-platform travel app with maps &amp; admin dashboard.</sub>
-      <details>
-        <summary><sub>Details</sub></summary>
-        <ul>
-          <li>Destination filtering, nested comments &amp; RBAC security rules.</li>
-          <li>Admin analytics dashboard with live Firestore data.</li>
-        </ul>
-      </details>
-      <br/>
-      <img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square" alt="Flutter" />
-      <img src="https://img.shields.io/badge/Firebase-1E293B?style=flat-square" alt="Firebase" />
-      <img src="https://img.shields.io/badge/OpenStreetMap-334155?style=flat-square" alt="OpenStreetMap" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>CineVerse Movie Booking</strong> · <code>movie_ticket_db</code><br/>
-      <sub>Cinema ticket platform with showtimes &amp; seat selection.</sub>
-      <details>
-        <summary><sub>Details</sub></summary>
-        <ul>
-          <li>Clean Spring Boot MVC architecture with Thymeleaf views.</li>
-          <li>Structured MySQL database for halls, schedules &amp; bookings.</li>
-        </ul>
-      </details>
-      <br/>
-      <img src="https://img.shields.io/badge/Spring_Boot-0F172A?style=flat-square" alt="Spring Boot" />
-      <img src="https://img.shields.io/badge/Thymeleaf-1E293B?style=flat-square" alt="Thymeleaf" />
-      <img src="https://img.shields.io/badge/MySQL-334155?style=flat-square" alt="MySQL" />
-    </td>
-    <td width="50%" valign="top">
-      <strong>E-Commerce Analytics</strong> · <code>RFM &amp; ML</code><br/>
-      <sub>Customer segmentation &amp; predictive behavior pipeline.</sub>
-      <details>
-        <summary><sub>Details</sub></summary>
-        <ul>
-          <li>UCI Online Retail II dataset preprocessing with Pandas.</li>
-          <li>RFM clustering via K-Means &amp; prediction with XGBoost.</li>
-        </ul>
-      </details>
-      <br/>
-      <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square" alt="Python" />
-      <img src="https://img.shields.io/badge/K--Means-1E293B?style=flat-square" alt="K-Means" />
-      <img src="https://img.shields.io/badge/XGBoost-334155?style=flat-square" alt="XGBoost" />
-    </td>
-  </tr>
-</table>
+**Domestic Flight Booking** · `QL_DatVeMayBay`  
+End-to-end airline reservation platform with real-time seat locking and automated VAT invoicing.  
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-0F172A?style=flat-square) ![ADO.NET](https://img.shields.io/badge/ADO.NET-1E293B?style=flat-square) ![SQL Server](https://img.shields.io/badge/SQL_Server-334155?style=flat-square)
+<details>
+<summary><sub>Architecture &amp; highlights</sub></summary>
+
+- 17-table relational schema designed on SQL Server.
+- 15-minute payment timeout lock, transit routing, and automated VAT invoicing.
+
+</details>
+
+---
+
+**Việt Đi Travel Guide** · `VietDi_Mobile`  
+Cross-platform travel discovery app with interactive maps and a role-based admin dashboard.  
+![Flutter](https://img.shields.io/badge/Flutter-0F172A?style=flat-square) ![Firebase](https://img.shields.io/badge/Firebase-1E293B?style=flat-square) ![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap-334155?style=flat-square)
+<details>
+<summary><sub>Architecture &amp; highlights</sub></summary>
+
+- Destination filtering, nested comments, and role-based access control (RBAC).
+- Admin analytics dashboard powered by live Firestore data.
+
+</details>
+
+---
+
+**CineVerse Movie Booking** · `movie_ticket_db`  
+Web-based cinema ticket reservation platform with showtime scheduling and seat selection.  
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-0F172A?style=flat-square) ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-1E293B?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-334155?style=flat-square)
+<details>
+<summary><sub>Architecture &amp; highlights</sub></summary>
+
+- Clean Spring Boot MVC architecture with server-rendered Thymeleaf views.
+- Structured MySQL schema managing halls, showtimes, and seat bookings.
+
+</details>
+
+---
+
+**E-Commerce Analytics** · `RFM & ML`  
+Customer segmentation and predictive behavior pipeline built on transaction datasets.  
+![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square) ![K-Means](https://img.shields.io/badge/K--Means-1E293B?style=flat-square) ![XGBoost](https://img.shields.io/badge/XGBoost-334155?style=flat-square)
+<details>
+<summary><sub>Architecture &amp; highlights</sub></summary>
+
+- UCI Online Retail II dataset preprocessing and RFM feature engineering with Pandas.
+- Unsupervised clustering via K-Means and predictive modeling using XGBoost.
+
+</details>
 
 <br/>
 
