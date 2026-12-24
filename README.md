@@ -1,5 +1,5 @@
 <div align="center">
-    <img width="300" src="./assets/main.gif" alt="Header Animation" />
+    <img width="300" src="./main.gif" alt="Header Animation" />
     <br/>
     <br/>
     <a href="https://git.io/typing-svg">
