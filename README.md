@@ -49,19 +49,19 @@ const xXHvngXx = {
     <tr>
       <td align="center" width="33%">
         <a href="https://www.hackerrank.com/certificates/bd7b46f2ee3f">
-          <img src="./assets/certs/se.jpg" alt="Software Engineer" width="100%" />
+          <img src="./assets/certs/software_engineer-certificate.jpg" alt="Software Engineer" width="100%" />
         </a>
         <br/><sub><b>Software Engineer (Role)</b></sub>
       </td>
       <td align="center" width="33%">
         <a href="https://www.hackerrank.com/certificates/02d52bfc5d63">
-          <img src="./assets/certs/sql.jpg" alt="SQL Advanced" width="100%" />
+          <img src="./assets/certs/sql_advanced-certificate.jpg" alt="SQL Advanced" width="100%" />
         </a>
         <br/><sub><b>SQL (Advanced)</b></sub>
       </td>
       <td align="center" width="33%">
         <a href="https://www.hackerrank.com/certificates/f68004ed8ea3">
-          <img src="./assets/certs/rest-api.jpg" alt="REST API Intermediate" width="100%" />
+          <img src="./assets/certs/rest_api_intermediate-certificate.jpg" alt="REST API Intermediate" width="100%" />
         </a>
         <br/><sub><b>REST API (Intermediate)</b></sub>
       </td>
@@ -69,19 +69,19 @@ const xXHvngXx = {
     <tr>
       <td align="center" width="33%">
         <a href="https://www.hackerrank.com/certificates/6ae69c135304">
-          <img src="./assets/certs/ps.jpg" alt="Problem Solving Intermediate" width="100%" />
+          <img src="./assets/certs/problem_solving_intermediate-certificate.jpg" alt="Problem Solving Intermediate" width="100%" />
         </a>
         <br/><sub><b>Problem Solving (Intermediate)</b></sub>
       </td>
       <td align="center" width="33%">
         <a href="https://www.hackerrank.com/certificates/51eb0984341e">
-          <img src="./assets/certs/java.jpg" alt="Java Basic" width="100%" />
+          <img src="./assets/certs/java_basic-certificate.jpg" alt="Java Basic" width="100%" />
         </a>
         <br/><sub><b>Java (Basic)</b></sub>
       </td>
       <td align="center" width="33%">
         <a href="https://www.hackerrank.com/certificates/bdbf26a8c330">
-          <img src="./assets/certs/csharp.jpg" alt="C# Basic" width="100%" />
+          <img src="./assets/certs/c_sharp_basic-certificate.jpg" alt="C# Basic" width="100%" />
         </a>
         <br/><sub><b>C# (Basic)</b></sub>
       </td>
